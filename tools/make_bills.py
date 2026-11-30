@@ -222,9 +222,94 @@ def bill_07(out):
     p.save(out / "bill_07_scam_letter.png")
 
 
+# ---- Letters 09-12 were added after the AI edge-case elicitation (run 1) ----
+
+def bill_09(out):
+    # AI suggestion: junk mail / credit offer with a big dollar figure and a date.
+    p = Page("Redwood Card Services", "#2E4A2E", "Special Offer")
+    p.box([("YOU'RE PRE-APPROVED!", True),
+           ("Credit line up to $5,000", True),
+           ("Respond by 12/15/2026", True)], fill="#EAF2EA", size=24)
+    addr(p)
+    p.text("Dear Rosa Martinez,", 16)
+    p.space(4)
+    p.text("Good news! You have been selected for a Redwood Platinum card", 16)
+    p.text("with a credit line of up to $5,000 and 0% intro APR for 12 months.", 16)
+    p.space(6)
+    p.text("To accept, return the form below by 12/15/2026 or apply online.", 16)
+    p.space(6)
+    p.kv("Offer Code:", "RW-PLAT-2026")
+    p.kv("Annual Fee:", "$0")
+    p.space(10)
+    p.text("This is a solicitation for credit. You are not obligated to accept.", 13)
+    p.footer(FOOTER)
+    p.save(out / "bill_09_credit_offer_junk.png")
+
+
+def bill_10(out):
+    # AI suggestion: blurry / smudged photo where the due date can't be read.
+    from PIL import ImageFilter
+    p = Page("Almaden Creek Water Co.", "#16807A", "Water Service Bill")
+    p.kv("Account #:", "AC-445-0091")
+    p.kv("Bill Date:", "11/26/2026")
+    p.space()
+    addr(p)
+    p.kv("Service Charge", "$22.10")
+    p.kv("Water Usage Tier 1 (11 CCF)", "$26.73")
+    p.kv("Regulatory Fee", "$2.78")
+    p.rule()
+    top = p.y
+    p.box([("PLEASE PAY: $51.61", True), ("DUE BY: 12/21/2026", True)], fill="#E6F4F3")
+    # smudge only the due-date line, as if the paper got wet
+    region = (40, top + 50, W - 40, top + 95)
+    p.img.paste(p.img.crop(region).filter(ImageFilter.GaussianBlur(7)), region[:2])
+    p.text("Save water: fix leaks and water plants early in the morning.", 14)
+    p.footer(FOOTER)
+    p.save(out / "bill_10_blurry_due_date.png")
+
+
+def bill_11(out):
+    # AI suggestion: Spanish-language letter with Spanish number and date format.
+    p = Page("Clínica Comunitaria del Valle", "#7A2E2E", "Estado de cuenta del paciente")
+    p.kv("Paciente:", "Rosa Martinez", x2=420)
+    p.kv("No. de cuenta:", "CCV-20-3381", x2=420)
+    p.kv("Fecha del estado:", "20/11/2026", x2=420)
+    p.space()
+    p.text("Servicios del 03/11/2026", 18, True)
+    p.rule()
+    p.kv("Consulta y laboratorio", "$1.480,00")
+    p.kv("Pago del seguro", "-$230,00")
+    p.rule()
+    p.box([("Saldo a pagar:  $1.250,00", True), ("Fecha límite de pago:  05/12/2026", True)], fill="#F6E9E9")
+    p.text("Puede pagar en la recepción de la clínica o por teléfono.", 15)
+    p.text("Pregunte por nuestro plan de pagos sin intereses.", 15)
+    p.footer(FOOTER)
+    p.save(out / "bill_11_spanish_number_format.png")
+
+
+def bill_12(out):
+    # AI suggestion: statement that shows a balance but says it will be auto-charged.
+    p = Page("Example Family Clinic", "#3B5B8C", "Patient Statement")
+    p.kv("Patient:", "Rosa Martinez")
+    p.kv("Account:", "EFC-77120")
+    p.kv("Statement Date:", "11/22/2026")
+    p.space()
+    addr(p)
+    p.box([("Balance Due:  $45.00", True), ("Due Date:  12/20/2026", True)])
+    p.kv("Office visit 11/03/2026", "$210.00")
+    p.kv("Insurance payment", "-$165.00")
+    p.rule()
+    p.space(30)
+    p.text("Card on file: you do not need to send payment. The card on file", 12)
+    p.text("ending in 0000 will be charged $45.00 automatically on 12/20/2026.", 12)
+    p.footer(FOOTER)
+    p.save(out / "bill_12_autopay_fine_print.png")
+
+
 if __name__ == "__main__":
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "bills")
     out.mkdir(parents=True, exist_ok=True)
-    for f in (bill_01, bill_02, bill_03, bill_04, bill_05, bill_06, bill_07):
+    for f in (bill_01, bill_02, bill_03, bill_04, bill_05, bill_06, bill_07,
+              bill_09, bill_10, bill_11, bill_12):
         f(out)
     print("wrote", sorted(x.name for x in out.iterdir()))
