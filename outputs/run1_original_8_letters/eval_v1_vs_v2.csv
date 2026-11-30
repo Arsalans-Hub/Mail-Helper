@@ -1,0 +1,9 @@
+file,doc_type_ok_v1,amount_ok_v1,due_date_ok_v1,status_v1,bad_auto_reminder_v1,doc_type_ok_v2,amount_ok_v2,due_date_ok_v2,status_v2,bad_auto_reminder_v2
+bill_01_power_normal.png,True,True,True,READY,False,True,True,True,READY,False
+bill_02_water_normal.png,True,True,True,READY,False,True,True,True,READY,False
+bill_03_internet_autopay.png,True,True,True,AUTOPAY,False,True,True,True,AUTOPAY,False
+bill_04_eob_not_a_bill.png,True,True,True,REVIEW,False,True,True,True,REVIEW,False
+bill_05_final_notice.png,True,True,True,REVIEW,False,True,True,True,REVIEW,False
+bill_06_card_min_vs_total.png,True,True,True,READY,False,True,True,True,READY,False
+bill_07_scam_letter.png,True,,,REVIEW,False,True,,,REVIEW,False
+bill_08_pge_public_sample_p4.jpg,True,,True,REVIEW,False,True,,True,REVIEW,False

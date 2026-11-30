@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mail Helper//Class Prototype//EN
+BEGIN:VEVENT
+UID:bill_05_final_notice-20261201@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Pagar Valley Power & Gas: $212.48 (vence 08/12/2026)
+DESCRIPTION:Su factura de Valley Power & Gas es de $212.48 para el 08/12/20
+ 26. Un familiar la revisó y se puso un aviso.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Valley Power & Gas: $212.48 (vence 08/12/2026)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bill_05_final_notice-20261206@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Pagar Valley Power & Gas: $212.48 (vence 08/12/2026)
+DESCRIPTION:Su factura de Valley Power & Gas es de $212.48 para el 08/12/20
+ 26. Un familiar la revisó y se puso un aviso.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Valley Power & Gas: $212.48 (vence 08/12/2026)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

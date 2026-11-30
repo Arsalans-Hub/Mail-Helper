@@ -1,0 +1,5 @@
+file,priority,sender,doc_type,amount_due,due_date,reasons
+bill_05_final_notice.png,URGENT,Valley Power & Gas,final_notice,212.48,2026-12-08,['doc_type is final_notice']
+bill_04_eob_not_a_bill.png,normal,Golden Oak Health Plan,not_a_bill,,,['doc_type is not_a_bill']
+bill_07_scam_letter.png,normal,COUNTY UTILITY COLLECTIONS DEPT,possible_scam,389.0,,"['doc_type is possible_scam', 'red flags: Payment by gift cards (Google Play or Target); Extreme time pressure (48 hours); Telling the reader not to contact the utility company directly; Generic sender name without account number']"
+bill_08_pge_public_sample_p4.jpg,normal,PG&E,unclear,,,"['confidence is low', 'doc_type is unclear']"

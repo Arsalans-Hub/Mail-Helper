@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mail Helper//Class Prototype//EN
+BEGIN:VEVENT
+UID:bill_06_card_min_vs_total-20261213@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Pagar Redwood Card Services: $1\,248.30 (vence 20/12/2026)
+DESCRIPTION:Tiene una cuenta de Redwood Card Services. Debe pagar $1\,248.3
+ 0 antes del 20/12/2026. Ya puse un aviso en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Redwood Card Services: $1\,248.30 (vence 20/12/2026)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bill_06_card_min_vs_total-20261218@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pagar Redwood Card Services: $1\,248.30 (vence 20/12/2026)
+DESCRIPTION:Tiene una cuenta de Redwood Card Services. Debe pagar $1\,248.3
+ 0 antes del 20/12/2026. Ya puse un aviso en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Redwood Card Services: $1\,248.30 (vence 20/12/2026)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

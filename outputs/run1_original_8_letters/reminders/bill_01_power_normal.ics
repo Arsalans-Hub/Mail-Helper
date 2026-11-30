@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mail Helper//Class Prototype//EN
+BEGIN:VEVENT
+UID:bill_01_power_normal-20261208@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Pagar Valley Power & Gas: $84.20 (vence 15/12/2026)
+DESCRIPTION:Su factura de Valley Power & Gas es de $84.20 y vence el 15/12/
+ 2026. Ya puse este aviso en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Valley Power & Gas: $84.20 (vence 15/12/2026)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bill_01_power_normal-20261213@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Pagar Valley Power & Gas: $84.20 (vence 15/12/2026)
+DESCRIPTION:Su factura de Valley Power & Gas es de $84.20 y vence el 15/12/
+ 2026. Ya puse este aviso en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Valley Power & Gas: $84.20 (vence 15/12/2026)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
