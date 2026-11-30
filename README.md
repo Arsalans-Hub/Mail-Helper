@@ -119,7 +119,7 @@ flowchart LR
 1. Open `mail_helper_prototype.ipynb` in Google Colab.
 2. Add your key: 🔑 **Secrets** → name `GEMINI_API_KEY` → turn on notebook access. The key is never printed or saved.
 3. Set `REPO_URL` in section 2 (or upload `bills.zip` when asked).
-4. **Runtime → Run all.** About 25 API calls, about 4 minutes on the free tier. `REFERENCE_DATE` is fixed at 2026-12-01 so reruns give the same days-left values.
+4. **Runtime → Run all.** About 25 API calls, about 8 minutes on the free tier. `REFERENCE_DATE` is fixed at 2026-12-01 so reruns give the same days-left values.
 
 ## Repository structure
 ```
