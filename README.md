@@ -5,7 +5,7 @@ Team: TODO · Members: TODO
 
 Mail Helper is a small prototype we built in Google Colab. You take a photo of a letter, and it figures out whether the letter is a bill, how much is owed and when it's due. Then it writes a short explanation in Spanish and adds calendar reminders. If a letter looks risky or confusing, a family member checks it first.
 
-**Links:** [Notebook](mail_helper_prototype.ipynb) · [Outputs](outputs/) · [Test letters](bills/) · [Slides](TODO)
+**Links:** [Notebook](mail_helper_prototype.ipynb) · [Outputs](outputs/) · [Test letters](bills/) · [Slides](https://www.canva.com/design/DAHcb82Lq7w/p8jrke0EJgJbXfWrcpOeYw/edit)
 
 ![The 12 test letters](docs/01_letters.png)
 
