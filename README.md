@@ -1,4 +1,4 @@
-# Mail Helper: helping seniors keep up with bills that come in the mail
+# Mail Helper: Helping seniors keep up with bills that come in the mail
 
 **AI for Social Good project** · SDG 10 (Reduced Inequalities) · SDG 1 (No Poverty)
 Team: TODO · Members: TODO
