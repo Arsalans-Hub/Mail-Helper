@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mail Helper//Class Prototype//EN
+BEGIN:VEVENT
+UID:bill_11_spanish_number_format-20261203@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Pagar Clínica Comunitaria del Valle: $1\,250.00 (vence 05/12/2026)
+DESCRIPTION:Su cuenta de Clínica Comunitaria del Valle es por $1\,250.00. 
+ Debe pagar antes del 05/12/2026. Anoté un recordatorio en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Clínica Comunitaria del Valle: $1\,250.00 (vence 05/12/2
+ 026)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mail Helper//Class Prototype//EN
+BEGIN:VEVENT
+UID:bill_02_water_normal-20261215@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Pagar Almaden Creek Water Co.: $46.75 (vence 22/12/2026)
+DESCRIPTION:Su factura de Almaden Creek Water Co. es de $46.75 y debe pagar
+ se el 22/12/2026. Ya puse un aviso en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Almaden Creek Water Co.: $46.75 (vence 22/12/2026)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bill_02_water_normal-20261220@mailhelper.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pagar Almaden Creek Water Co.: $46.75 (vence 22/12/2026)
+DESCRIPTION:Su factura de Almaden Creek Water Co. es de $46.75 y debe pagar
+ se el 22/12/2026. Ya puse un aviso en su calendario.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Pagar Almaden Creek Water Co.: $46.75 (vence 22/12/2026)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
