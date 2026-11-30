@@ -1,4 +1,5 @@
 # Mail Helper: Helping seniors keep up with bills that come in the mail
+(Arsalan Kamal, Quynh Nguyen, Srikar Kusampudi, Jaiden Pascua)
 
 **AI for Social Good project** · SDG 10 (Reduced Inequalities) · SDG 1 (No Poverty)
 Team: TODO · Members: TODO
